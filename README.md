@@ -25,3 +25,7 @@ Run the tests with `cargo test --locked`.
 ## Current scope
 
 The tool reads object and executable section tables. Dependency resolution and size attribution by symbol are future work.
+
+## Input limits
+
+File inputs must be regular files and are limited to 16 MiB per file.
