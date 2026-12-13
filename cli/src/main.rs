@@ -60,7 +60,7 @@ mod tests {
     #[test]
     fn example() {
         assert_eq!(
-            run("", &["examples/minimal.elf".to_owned()]).unwrap(),
+            run("", &[concat!(env!("CARGO_MANIFEST_DIR"), "/../examples/minimal.elf").to_owned()]).unwrap(),
             "Elf X86_64\n.shstrtab 17\n.text 1\n"
         );
     }
