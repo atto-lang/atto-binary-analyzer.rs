@@ -3,6 +3,7 @@ use std::process::{Command, Output, Stdio};
 
 fn invoke(args: &[&str], input: &str) -> Output {
     let mut child = Command::new(env!("CARGO_BIN_EXE_atto-binary-analyzer"))
+        .current_dir(concat!(env!("CARGO_MANIFEST_DIR"), "/.."))
         .args(args)
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())
